@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #f9fafb;
+}
+
+h1 {
+  color: #1e40af;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #334155;
+  margin-top: 30px;
+}
+
+/* Warna Teks */
+.warna1 { color: blue; }
+.warna2 { color: red; }
+.warna3 { color: green; }
+
+/* Font */
+.font1 { font-family: Arial, sans-serif; }
+.font2 { font-family: 'Times New Roman', serif; }
+.font3 { font-family: 'Courier New', monospace; }
+
+/* Ukuran Teks */
+.ukuran1 { font-size: 14px; }
+.ukuran2 { font-size: 18px; }
+.ukuran3 { font-size: 24px; font-weight: bold; }
+
+/* Alignment */
+.align-left    { text-align: left; }
+.align-center  { text-align: center; }
+.align-right   { text-align: right; }
+.align-justify { text-align: justify; }
+
+footer {
+  margin-top: 50px;
+  text-align: center;
+  color: #64748b;
+}
